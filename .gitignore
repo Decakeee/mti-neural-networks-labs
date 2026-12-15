@@ -1,0 +1,9 @@
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+*.npz
+imdb_word_index.json
+*.pth
+UCF101_subset.tar.gz
+pump_test.csv
+forecast_30.csv
